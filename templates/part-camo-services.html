@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PART CAMO Services | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .service-detail {
+            padding: 80px 0;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .camo-process {
+            background: var(--light-navy);
+            color: var(--white);
+            padding: 60px 0;
+            margin-top: 60px;
+            border-radius: 10px;
+        }
+
+        .process-step {
+            margin-bottom: 30px;
+        }
+
+        .process-step h4 {
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h1>PART CAMO Services</h1>
+            <p>Expert Continuing Airworthiness Management Organization Solutions</p>
+            <a href="ContactUs.html" class="btn" style="margin-top: 20px;">Start Your CAMO Journey</a>
+        </div>
+    </section>
+
+    <section class="service-detail">
+        <div class="container">
+            <h2>Comprehensive PART CAMO Solutions</h2>
+            <p>EASA Part CAMO compliance is fundamental to aircraft safety and operational integrity. Our specialized CAMO services ensure your organization meets regulatory requirements while optimizing continuing airworthiness management processes for maximum efficiency and safety.</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>CAME Development & Maintenance</h3>
+                    <p>Complete Continuing Airworthiness Management Exposition development and ongoing maintenance services.</p>
+                    <ul class="benefits-list">
+                        <li>Initial CAME development and regulatory approval</li>
+                        <li>CAME amendment management and control</li>
+                        <li>Procedure development and implementation</li>
+                        <li>Document control and revision management</li>
+                        <li>Regulatory compliance assurance</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3>Airworthiness Review Management</h3>
+                    <p>Comprehensive airworthiness review certificate management and renewal services.</p>
+                    <ul class="benefits-list">
+                        <li>ARC scheduling and planning</li>
+                        <li>Airworthiness review execution</li>
+                        <li>Certificate renewal management</li>
+                        <li>Technical records review and validation</li>
+                        <li>Regulatory reporting and documentation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Maintenance Program Management</h3>
+                    <p>Effective management and optimization of aircraft maintenance programs.</p>
+                    <ul class="benefits-list">
+                        <li>Maintenance program approval management</li>
+                        <li>Program amendment coordination</li>
+                        <li>Reliability program oversight</li>
+                        <li>Maintenance interval optimization</li>
+                        <li>Regulatory compliance monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Technical Records Oversight</h3>
+                    <p>Comprehensive management and oversight of aircraft technical records.</p>
+                    <ul class="benefits-list">
+                        <li>Technical records system implementation</li>
+                        <li>Records compliance monitoring</li>
+                        <li>Airworthiness data management</li>
+                        <li>Document retention compliance</li>
+                        <li>Digital records transformation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔗</div>
+                    <h3>CAMO Interface Management</h3>
+                    <p>Effective coordination between CAMO, maintenance organizations, and operators.</p>
+                    <ul class="benefits-list">
+                        <li>Part 145 organization interface management</li>
+                        <li>Operator coordination and communication</li>
+                        <li>Regulatory authority liaison</li>
+                        <li>Lessor/lessee agreement compliance</li>
+                        <li>Stakeholder communication management</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Compliance Monitoring</h3>
+                    <p>Continuous monitoring and assurance of regulatory compliance.</p>
+                    <ul class="benefits-list">
+                        <li>Compliance monitoring program development</li>
+                        <li>Internal audit program management</li>
+                        <li>Finding management and corrective actions</li>
+                        <li>Regulatory change management</li>
+                        <li>Safety performance monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="camo-process">
+            <h2 style="text-align: center; margin-bottom: 40px;">Our CAMO Implementation Process</h2>
+            <div class="process-step">
+                <h4>Phase 1: Gap Analysis & Planning</h4>
+                <p>Comprehensive assessment of current processes against EASA Part CAMO requirements and development of implementation roadmap.</p>
+            </div>
+            <div class="process-step">
+                <h4>Phase 2: Documentation Development</h4>
+                <p>Creation of CAME, procedures, and supporting documentation tailored to your organization's specific needs.</p>
+            </div>
+            <div class="process-step">
+                <h4>Phase 3: System Implementation</h4>
+                <p>Implementation of processes, systems, and tools to support effective continuing airworthiness management.</p>
+            </div>
+            <div class="process-step">
+                <h4>Phase 4: Training & Competence</h4>
+                <p>Comprehensive training programs for CAMO staff and management to ensure regulatory competence.</p>
+            </div>
+            <div class="process-step">
+                <h4>Phase 5: Regulatory Approval</h4>
+                <p>Support through the regulatory approval process and preparation for initial audit.</p>
+            </div>
+        </div>
+    </div>
+
+    <section style="background: var(--light-grey); padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center">CAMO Excellence Delivers Operational Confidence</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Our CAMO services provide airlines with the foundation for safe and efficient operations:</p>
+                <ul class="benefits-list" style="display: inline-block; text-align: left;">
+                    <li><strong>100% success rate</strong> in initial CAMO certification</li>
+                    <li><strong>Zero major findings</strong> in regulatory audits</li>
+                    <li><strong>40% reduction</strong> in administrative burden</li>
+                    <li><strong>Real-time visibility</strong> into aircraft airworthiness status</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

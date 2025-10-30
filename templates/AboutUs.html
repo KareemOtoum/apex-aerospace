@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .about-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .partner-profiles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .profile-card {
+            text-align: center;
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 5px solid var(--light-grey);
+        }
+
+        .focus-list {
+            list-style: none;
+            text-align: left;
+            margin-top: 15px;
+        }
+
+        .focus-list li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .focus-list li:before {
+            content: "▸";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .timeline-item:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="AboutUs.html">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="ContactUs.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>About Apex Aerospace Compliance Group</h1>
+            <p>Transforming Aviation Compliance into Operational Advantage</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Our Story</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 30px;">
+                Founded by two aviation industry veterans with over 50 years of combined experience, 
+                Apex Aerospace Compliance Group was born from a shared vision: to bridge the critical gap 
+                between regulatory compliance and operational excellence in aviation maintenance.
+            </p>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🎯</div>
+                    <h3>Our Mission</h3>
+                    <p>To transform aviation safety and compliance into tangible operational advantages, 
+                    enabling our clients to achieve superior fleet performance, reduced costs, and 
+                    enhanced business outcomes.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">🚀</div>
+                    <h3>Our Vision</h3>
+                    <p>To become the most trusted advisor to aviation operators worldwide on the 
+                    integration of compliance, engineering, and maintenance excellence.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">💡</div>
+                    <h3>Our Approach</h3>
+                    <p>We don't just help you meet regulatory requirements—we help you leverage 
+                    compliance as a strategic asset that drives efficiency, reliability, and 
+                    competitive advantage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-grey);">
+        <div class="container">
+            <h2 class="text-center">Our Leadership Team</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 50px;">
+                With decades of hands-on experience in aviation maintenance, engineering, and quality systems, 
+                our leadership team brings unparalleled expertise to every engagement.
+            </p>
+            
+            <div class="partner-profiles">
+                <div class="profile-card">
+                    <img src="E:\APEX Consulting\Fadi Otoum.jpg" alt="Fadi Otoum" class="profile-img">
+                    <h3>Fadi Otoum</h3>
+                    <p><strong>Co-Founder & Managing Partner – Maintenance & Systems</strong></p>
+                    <p>With 25 years dedicated to aircraft maintenance planning and MRO systems optimization, 
+                    Fadi specializes in turning complex regulations into streamlined, efficient operations.</p>
+                    <ul class="focus-list">
+                        <li>Aircraft Maintenance Planning (Part CAMO/145)</li>
+                        <li>MRO Systems Implementation Leadership</li>
+                        <li>Ground Time Reduction Strategies</li>
+                        <li>Lean Process Implementation</li>
+                        <li>Maintenance Program Optimization</li>
+                        <li>Operational Efficiency Analysis</li>
+                    </ul>
+                    <p style="margin-top: 20px; font-style: italic;">
+                        "Our goal is to make compliance a competitive advantage, not a regulatory burden."
+                    </p>
+                </div>
+                
+                <div class="profile-card">
+                    <img src="E:\APEX Consulting\Raed Qutob.jpg" alt="Raed Qutob" class="profile-img">
+                    <h3>Raed Qutob</h3>
+                    <p><strong>Co-Founder & Managing Partner – Engineering & Quality</strong></p>
+                    <p>With over 30 years in aviation engineering and quality leadership, Raed has built 
+                    and transformed Quality Management Systems for some of the industry's most respected organizations.</p>
+                    <ul class="focus-list">
+                        <li>Quality Management Systems (QMS)</li>
+                        <li>Regulatory Compliance & Auditing</li>
+                        <li>Engineering Leadership</li>
+                        <li>Safety Management Systems (SMS)</li>
+                        <li>Technical Publications Management</li>
+                        <li>Airworthiness Directive Management</li>
+                    </ul>
+                    <p style="margin-top: 20px; font-style: italic;">
+                        "Quality should drive efficiency, not hinder it. We build systems that do both."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🛡️</div>
+                    <h3>Safety First</h3>
+                    <p>Uncompromising commitment to the highest safety standards in everything we do.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">⚖️</div>
+                    <h3>Integrity</h3>
+                    <p>Ethical, transparent, and confidential in all client engagements and recommendations.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">⭐</div>
+                    <h3>Excellence</h3>
+                    <p>Delivery of superior, measurable results that exceed client expectations.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3>Partnership</h3>
+                    <p>Deep collaboration with clients to understand and achieve their unique goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-navy); color: var(--White);">
+        <div class="container">
+            <h2 class="text-center">Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2025 - Present</h3>
+                        <p><strong>Global Expansion & Innovation</strong><br>
+                        Expanding our services globally while developing innovative digital solutions 
+                        for aviation compliance and maintenance optimization.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2025</h3>
+                        <p><strong>Company Foundation</strong><br>
+                        Apex Aerospace Compliance Group founded by Fadi Otoum and Raed Qutob, 
+                        combining 50+ years of aviation expertise.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2015-2022</h3>
+                        <p><strong>Industry Leadership</strong><br>
+                        Both partners held senior leadership positions at major airlines and MROs, 
+                        developing the methodologies that form our service foundation.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1995-2014</h3>
+                        <p><strong>Technical Excellence</strong><br>
+                        Decades of hands-on experience in aircraft maintenance, engineering, 
+                        and quality systems across multiple aircraft types and regulatory environments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-grey);">
+        <div class="container">
+            <h2 class="text-center">Why Choose Apex Aerospace?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🎓</div>
+                    <h3>Expertise</h3>
+                    <p>50+ years of combined aviation experience across all major aircraft types 
+                    and regulatory frameworks.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">🔧</div>
+                    <h3>Practical Solutions</h3>
+                    <p>We provide implementable solutions that work in real-world operational environments, 
+                    not just theoretical frameworks.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">📊</div>
+                    <h3>Measurable Results</h3>
+                    <p>We focus on delivering tangible outcomes with clear ROI—reduced costs, 
+                    improved efficiency, and enhanced compliance.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">🌍</div>
+                    <h3>Global Perspective</h3>
+                    <p>Experience working with EASA, FAA, and other major regulatory authorities 
+                    across multiple international markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container text-center">
+            <h2>Ready to Transform Your Operations?</h2>
+            <p style="max-width: 600px; margin: 20px auto 30px;">
+                Partner with us to turn regulatory compliance into your competitive advantage. 
+                Let's discuss how we can help you achieve operational excellence.
+            </p>
+            <a href="contact.html" class="btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

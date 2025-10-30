@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Records Services | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .service-detail {
+            padding: 80px 0;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .digital-transformation {
+            background: var(--light-navy);
+            color: var(--white);
+            padding: 60px 0;
+            margin-top: 60px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h1>Technical Records Services</h1>
+            <p>Digital Documentation Solutions Ensuring Compliance and Operational Efficiency</p>
+            <a href="ContactUs.html" class="btn" style="margin-top: 20px;">Transform Your Records Management</a>
+        </div>
+    </section>
+
+    <section class="service-detail">
+        <div class="container">
+            <h2>Comprehensive Technical Records Management</h2>
+            <p>In the aviation industry, technical records are not just documentation—they are the legal evidence of airworthiness and the foundation of operational safety. Our Technical Records Services transform paper-based systems into efficient digital solutions that ensure compliance while enhancing operational efficiency.</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Technical Records Review & Reporting</h3>
+                    <p>Comprehensive audit and analysis of technical records to ensure regulatory compliance and identify improvement opportunities.</p>
+                    <ul class="benefits-list">
+                        <li>Complete technical records compliance audit</li>
+                        <li>Gap analysis and missing documentation identification</li>
+                        <li>Fleet status and airworthiness reporting</li>
+                        <li>Airworthiness review certificate preparation support</li>
+                        <li>Regulatory compliance assessment</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💾</div>
+                    <h3>Digital Documentation Management</h3>
+                    <p>Transform paper-based systems into efficient digital solutions with advanced document management capabilities.</p>
+                    <ul class="benefits-list">
+                        <li>High-volume document scanning and digitization</li>
+                        <li>Secure electronic records storage and management</li>
+                        <li>Optical character recognition for data extraction</li>
+                        <li>Document management system implementation</li>
+                        <li>Digital workflow automation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🗄️</div>
+                    <h3>Technical Records Archiving</h3>
+                    <p>Secure and compliant storage solutions that protect your valuable technical documentation.</p>
+                    <ul class="benefits-list">
+                        <li>Aircraft technical logbook secure archiving</li>
+                        <li>Certificate of Release to Service record management</li>
+                        <li>Regulatory retention period compliance management</li>
+                        <li>Efficient document retrieval and access systems</li>
+                        <li>Disaster recovery and business continuity planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Storage Facility Management</h3>
+                    <p>Design and implementation of compliant storage facilities for technical records.</p>
+                    <ul class="benefits-list">
+                        <li>Storage facility design and compliance assessment</li>
+                        <li>Environmental control system implementation</li>
+                        <li>Security and access control system design</li>
+                        <li>Regulatory compliance certification support</li>
+                        <li>Facility optimization and space planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔗</div>
+                    <h3>Records Integration Services</h3>
+                    <p>Seamless integration of technical records with maintenance and operational systems.</p>
+                    <ul class="benefits-list">
+                        <li>MRO system integration and data migration</li>
+                        <li>API development for system interoperability</li>
+                        <li>Data quality assessment and cleansing</li>
+                        <li>Legacy system data extraction and conversion</li>
+                        <li>Real-time data synchronization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Analytics & Reporting</h3>
+                    <p>Transform records data into actionable business intelligence and compliance reporting.</p>
+                    <ul class="benefits-list">
+                        <li>Custom reporting and dashboard development</li>
+                        <li>Compliance monitoring and alerting</li>
+                        <li>Trend analysis and predictive analytics</li>
+                        <li>Regulatory reporting automation</li>
+                        <li>Performance metric development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="digital-transformation">
+            <h2 style="text-align: center; margin-bottom: 30px;">Digital Transformation Success Story</h2>
+            <h3>From Paper to Digital: A Major Airline's Journey</h3>
+            <p><strong>Challenge:</strong> A legacy carrier was struggling with paper-based technical records causing delays in aircraft transactions and regulatory compliance issues.</p>
+            <p><strong>Solution:</strong> We implemented a comprehensive digital records management system with automated workflows and integrated compliance monitoring.</p>
+            <p><strong>Results:</strong> 80% reduction in records retrieval time, 100% regulatory compliance, and $1.2M annual savings in administrative costs.</p>
+        </div>
+    </div>
+
+    <section style="background: var(--light-grey); padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center">Why Digital Records Management Matters</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Modern technical records management delivers significant operational advantages:</p>
+                <ul class="benefits-list" style="display: inline-block; text-align: left;">
+                    <li><strong>70-90% faster</strong> document retrieval and access</li>
+                    <li><strong>100% compliance</strong> with regulatory retention requirements</li>
+                    <li><strong>50-70% reduction</strong> in administrative overhead</li>
+                    <li><strong>Real-time visibility</strong> into aircraft status and maintenance history</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

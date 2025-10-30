@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .contact-info {
+            background: var(--light-navy);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .contact-card {
+            margin-bottom: 30px;
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--accent);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .service-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .service-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .service-option input {
+            width: auto;
+        }
+
+        .office-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .office-card {
+            text-align: center;
+            padding: 30px;
+            background: var(--white);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .office-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .map-container {
+            margin-top: 50px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="AboutUs.html">About</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="ContactUs.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Ready to Transform Your Aviation Operations? Let's Start the Conversation</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Get in Touch</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 50px;">
+                Whether you're facing regulatory challenges, operational inefficiencies, or planning 
+                for future growth, we're here to help. Contact us for a complimentary consultation 
+                and discover how we can transform your compliance framework into a competitive advantage.
+            </p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 30px; color: var(--accent);">Contact Information</h3>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h4>Email Us</h4>
+                        <p>info@apexaerospace.com</p>
+                        <p>solutions@apexaerospace.com</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h4>Call Us</h4>
+                        <p>+962 799963803 (Jordan)</p>
+                        <p>+1 (555) 123-4567 (USA)</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">🏢</div>
+                        <h4>Visit Us</h4>
+                        <p>123 Aviation Way, Suite 500</p>
+                        <p>Dallas, TX 75201, USA</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">🕒</div>
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 1:00 PM</p>
+                        <p>Emergency Support: 24/7 Available</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 30px;">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="quality">Quality Services</option>
+                                <option value="engineering">Engineering Services</option>
+                                <option value="planning">Planning Services</option>
+                                <option value="records">Technical Records</option>
+                                <option value="camo">PART CAMO Services</option>
+                                <option value="part145">PART 145 Services</option>
+                                <option value="consultation">General Consultation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Specific Areas of Interest</label>
+                            <div class="service-options">
+                                <div class="service-option">
+                                    <input type="checkbox" id="compliance" name="interest" value="compliance">
+                                    <label for="compliance">Regulatory Compliance</label>
+                                </div>
+                                <div class="service-option">
+                                    <input type="checkbox" id="maintenance" name="interest" value="maintenance">
+                                    <label for="maintenance">Maintenance Optimization</label>
+                                </div>
+                                <div class="service-option">
+                                    <input type="checkbox" id="software" name="interest" value="software">
+                                    <label for="software">MRO Systems</label>
+                                </div>
+                                <div class="service-option">
+                                    <input type="checkbox" id="audit" name="interest" value="audit">
+                                    <label for="audit">Audit Preparation</label>
+                                </div>
+                                <div class="service-option">
+                                    <input type="checkbox" id="certification" name="interest" value="certification">
+                                    <label for="certification">Certification</label>
+                                </div>
+                                <div class="service-option">
+                                    <input type="checkbox" id="training" name="interest" value="training">
+                                    <label for="training">Training</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your challenges and how we can help..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="urgency">Urgency Level</label>
+                            <select id="urgency" name="urgency">
+                                <option value="standard">Standard Inquiry</option>
+                                <option value="urgent">Urgent - Need response within 24 hours</option>
+                                <option value="emergency">Emergency - Immediate assistance required</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-grey);">
+        <div class="container">
+            <h2 class="text-center">Our Global Presence</h2>
+            <p class="text-center" style="max-width: 800px; margin: 0 auto 50px;">
+                While headquartered in Dallas, we serve clients worldwide with our comprehensive 
+                aviation compliance and operational excellence services.
+            </p>
+            
+            <div class="office-grid">
+                <div class="office-card">
+                    <div class="office-icon">🇺🇸</div>
+                    <h3>United States</h3>
+                    <p><strong>Headquarters</strong><br>
+                    123 Aviation Way, Suite 500<br>
+                    Dallas, TX 75201<br>
+                    +1 (555) 123-4567</p>
+                </div>
+                
+                <div class="office-card">
+                    <div class="office-icon">🇯🇴</div>
+                    <h3>Jordan</h3>
+                    <p><strong>Middle East Office</strong><br>
+                    Amman, Jordan<br>
+                    +962 799963803<br>
+                    Middle East Operations</p>
+                </div>
+                
+                <div class="office-card">
+                    <div class="office-icon">🇪🇺</div>
+                    <h3>Europe</h3>
+                    <p><strong>European Liaison</strong><br>
+                    Frankfurt, Germany<br>
+                    +49 123 456 789<br>
+                    EASA Compliance Specialists</p>
+                </div>
+                
+                <div class="office-card">
+                    <div class="office-icon">🌍</div>
+                    <h3>Global Support</h3>
+                    <p><strong>Remote Consulting</strong><br>
+                    Available Worldwide<br>
+                    24/7 Emergency Support<br>
+                    Virtual Consultation Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Visit Our Office</h2>
+            <div class="map-container">
+                <!-- Placeholder for Google Maps embed -->
+                <div style="background: var(--light-grey); height: 400px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🗺️</div>
+                        <h3>Interactive Map</h3>
+                        <p>123 Aviation Way, Suite 500, Dallas, TX 75201</p>
+                        <p><em>Google Maps integration would be implemented here</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--light-navy); color: var(--white);">
+        <div class="container text-center">
+            <h2>Schedule a Free Consultation</h2>
+            <p style="max-width: 600px; margin: 20px auto 30px;">
+                Ready to transform your aviation operations? Book a complimentary 60-minute 
+                operational review with our experts. We'll identify your biggest challenges 
+                and opportunities for improvement.
+            </p>
+            <a href="#" class="btn">Schedule Your Free Consultation</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Form validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Simulate form submission
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

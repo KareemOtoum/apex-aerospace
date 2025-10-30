@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planning Services | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .service-detail {
+            padding: 80px 0;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .planning-timeline {
+            background: var(--light-navy);
+            color: var(--white);
+            padding: 60px 0;
+            margin-top: 60px;
+            border-radius: 10px;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+        }
+
+        .timeline-item h4 {
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h1>Planning Services</h1>
+            <p>Strategic Maintenance Planning That Maximizes Aircraft Availability and Minimizes Costs</p>
+            <a href="ContactUs.html" class="btn" style="margin-top: 20px;">Optimize Your Maintenance Planning</a>
+        </div>
+    </section>
+
+    <section class="service-detail">
+        <div class="container">
+            <h2>Comprehensive Maintenance Planning Solutions</h2>
+            <p>Effective maintenance planning is the cornerstone of operational efficiency and cost control. Our Planning Services transform reactive maintenance approaches into proactive, data-driven strategies that maximize aircraft availability while minimizing operational disruptions and costs.</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Strategic Maintenance Planning</h3>
+                    <p>Develop long-term maintenance strategies that align with your operational and financial objectives.</p>
+                    <ul class="benefits-list">
+                        <li>10-year maintenance forecasting and budgeting</li>
+                        <li>Fleet composition and utilization optimization</li>
+                        <li>Resource planning and capacity analysis</li>
+                        <li>Risk assessment and mitigation planning</li>
+                        <li>Capital expenditure planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📅</div>
+                    <h3>Maintenance Program Implementation</h3>
+                    <p>Transform maintenance programs into actionable schedules and work packages.</p>
+                    <ul class="benefits-list">
+                        <li>Detailed check package development</li>
+                        <li>Advanced software-assisted planning</li>
+                        <li>Line maintenance optimization</li>
+                        <li>Hangar capacity and utilization planning</li>
+                        <li>Workforce scheduling and optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>Materials & Supply Chain Management</h3>
+                    <p>Optimize inventory and supply chain operations to support maintenance efficiency.</p>
+                    <ul class="benefits-list">
+                        <li>Inventory optimization and stock level analysis</li>
+                        <li>Vendor management system implementation</li>
+                        <li>Rotable pool management strategies</li>
+                        <li>Critical parts procurement planning</li>
+                        <li>Supply chain risk assessment</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Powerplant Management</h3>
+                    <p>Comprehensive engine and APU lifecycle management for optimal performance and cost control.</p>
+                    <ul class="benefits-list">
+                        <li>Engine health monitoring program development</li>
+                        <li>Shop visit forecasting and management</li>
+                        <li>Life-limited part tracking and planning</li>
+                        <li>APU maintenance optimization</li>
+                        <li>Engine lease return planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔩</div>
+                    <h3>Modification & STC Coordination</h3>
+                    <p>Manage aircraft modification projects from conception to certification and implementation.</p>
+                    <ul class="benefits-list">
+                        <li>STC project management and coordination</li>
+                        <li>Modification implementation planning</li>
+                        <li>Regulatory authority interface management</li>
+                        <li>Documentation and record management</li>
+                        <li>Cost-benefit analysis for modifications</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>MRO Selection & Oversight</h3>
+                    <p>Strategic management of third-party maintenance providers for optimal performance.</p>
+                    <ul class="benefits-list">
+                        <li>MRO capability and performance evaluation</li>
+                        <li>Maintenance service agreement development</li>
+                        <li>Vendor performance monitoring</li>
+                        <li>Quality oversight and audit management</li>
+                        <li>Contract compliance monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="planning-timeline">
+            <h2 style="text-align: center; margin-bottom: 40px;">Our Strategic Planning Approach</h2>
+            <div class="timeline-item">
+                <h4>Phase 1: Assessment & Analysis</h4>
+                <p>Comprehensive review of current maintenance operations, fleet status, and operational requirements to establish baseline performance metrics.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Phase 2: Strategy Development</h4>
+                <p>Development of customized maintenance strategies aligned with operational goals, regulatory requirements, and financial constraints.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Phase 3: Implementation Planning</h4>
+                <p>Detailed implementation roadmap with clear milestones, resource requirements, and performance indicators.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Phase 4: Continuous Optimization</h4>
+                <p>Ongoing monitoring, analysis, and adjustment of maintenance plans based on operational data and performance metrics.</p>
+            </div>
+        </div>
+    </div>
+
+    <section style="background: var(--light-grey); padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center">Planning Excellence Delivers Tangible Results</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Our clients achieve significant improvements through strategic maintenance planning:</p>
+                <ul class="benefits-list" style="display: inline-block; text-align: left;">
+                    <li><strong>20-35% improvement</strong> in aircraft utilization rates</li>
+                    <li><strong>15-25% reduction</strong> in maintenance-related ground time</li>
+                    <li><strong>10-20% cost savings</strong> through optimized inventory management</li>
+                    <li><strong>99% on-time</strong> maintenance completion rates</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

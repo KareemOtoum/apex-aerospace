@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality Services | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .service-detail {
+            padding: 80px 0;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h1>Quality Services</h1>
+            <p>Building Robust Compliance Frameworks That Drive Operational Excellence</p>
+            <a href="ContactUs.html" class="btn" style="margin-top: 20px;">Schedule Consultation</a>
+        </div>
+    </section>
+
+    <section class="service-detail">
+        <div class="container">
+            <h2>Comprehensive Quality Management Solutions</h2>
+            <p>In today's complex aviation regulatory environment, quality isn't just about compliance—it's about creating systems that enhance efficiency, reduce costs, and drive continuous improvement. Our Quality Services transform regulatory requirements from burdensome obligations into strategic advantages.</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Lean Process Optimization</h3>
+                    <p>Transform your operations through data-driven process improvement. We identify inefficiencies, eliminate waste, and implement lean principles that deliver measurable ROI.</p>
+                    <ul class="benefits-list">
+                        <li>Process mapping and value stream analysis</li>
+                        <li>Gap analysis against industry benchmarks</li>
+                        <li>Implementation of continuous improvement frameworks</li>
+                        <li>Measurable performance metrics and KPIs</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>MRO Software Optimization</h3>
+                    <p>Maximize your technology investments with customized software solutions that bridge functionality gaps in major MRO systems like TRAX and AMOS.</p>
+                    <ul class="benefits-list">
+                        <li>Custom add-on development for specific operational needs</li>
+                        <li>Long-term capacity planning modules</li>
+                        <li>Automated task card management from OEM documentation</li>
+                        <li>Seamless integration with existing systems</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Technical Documentation</h3>
+                    <p>Develop comprehensive regulatory and operational documentation that not only meets compliance requirements but enhances operational efficiency.</p>
+                    <ul class="benefits-list">
+                        <li>MOE, CAME, and SMS manual development</li>
+                        <li>ETOPS and RVSM operational documentation</li>
+                        <li>Quality Management System documentation</li>
+                        <li>Procedure writing and standardization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Comprehensive Auditing</h3>
+                    <p>Prepare for regulatory scrutiny with confidence through our thorough audit preparation and management services.</p>
+                    <ul class="benefits-list">
+                        <li>EASA/FAA regulatory audit preparation</li>
+                        <li>IOSA readiness assessment and support</li>
+                        <li>Supplier and vendor quality audits</li>
+                        <li>Internal quality audit programs</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📜</div>
+                    <h3>Regulatory Licensing</h3>
+                    <p>Navigate complex certification processes with expert guidance and support for all regulatory approvals.</p>
+                    <ul class="benefits-list">
+                        <li>Part CAMO and Part 145 initial certification</li>
+                        <li>FAA Repair Station certification support</li>
+                        <li>Supplemental Type Certificate management</li>
+                        <li>International validation support</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Compliance Assurance</h3>
+                    <p>Maintain continuous regulatory compliance through proactive monitoring and management systems.</p>
+                    <ul class="benefits-list">
+                        <li>Compliance monitoring program development</li>
+                        <li>Regulatory change management</li>
+                        <li>Safety performance monitoring</li>
+                        <li>Quality assurance program implementation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--light-grey); padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center">Why Choose Our Quality Services?</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Our Quality Services deliver tangible business outcomes:</p>
+                <ul class="benefits-list" style="display: inline-block; text-align: left;">
+                    <li><strong>99.9% audit success rate</strong> with regulatory authorities</li>
+                    <li><strong>30% reduction</strong> in compliance-related administrative costs</li>
+                    <li><strong>50% faster</strong> certification and approval processes</li>
+                    <li><strong>Proactive compliance</strong> that prevents costly findings</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

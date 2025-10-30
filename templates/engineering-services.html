@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Services | Apex Aerospace Compliance Group</title>
+    <style>
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .service-hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1468436139062-f60a71c5c892?ixlib=rb-4.0.3&w=1200&h=600&fit=crop');
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        .service-detail {
+            padding: 80px 0;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefits-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .benefits-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .case-study {
+            background: var(--light-navy);
+            color: var(--white);
+            padding: 60px 0;
+            margin-top: 60px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="service-hero">
+        <div class="container">
+            <h1>Engineering Services</h1>
+            <p>Technical Excellence Driving Operational Efficiency and Aircraft Performance</p>
+            <a href="ContactUs.html" class="btn" style="margin-top: 20px;">Discuss Your Engineering Needs</a>
+        </div>
+    </section>
+
+    <section class="service-detail">
+        <div class="container">
+            <h2>Advanced Engineering Solutions for Modern Aviation</h2>
+            <p>Our Engineering Services combine deep technical expertise with practical operational knowledge to deliver solutions that enhance aircraft reliability, optimize maintenance programs, and reduce operating costs. We bridge the gap between engineering theory and operational reality.</p>
+
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Technical Publications Management</h3>
+                    <p>Streamline your technical documentation lifecycle with our comprehensive publication management services.</p>
+                    <ul class="benefits-list">
+                        <li>OEM documentation coordination and control</li>
+                        <li>Custom manual development and maintenance</li>
+                        <li>Automated revision control systems</li>
+                        <li>Digital publication implementation</li>
+                        <li>Regulatory compliance assurance</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚠️</div>
+                    <h3>Airworthiness Directive Management</h3>
+                    <p>Proactive AD management that ensures compliance while minimizing operational disruption.</p>
+                    <ul class="benefits-list">
+                        <li>Automated AD monitoring and alerting</li>
+                        <li>Technical compliance validation</li>
+                        <li>Alternative means of compliance development</li>
+                        <li>Fleet-wide impact analysis</li>
+                        <li>Implementation planning and tracking</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Service Bulletin Management</h3>
+                    <p>Optimize SB implementation with customized engineering solutions that maximize value.</p>
+                    <ul class="benefits-list">
+                        <li>SB technical and economic evaluation</li>
+                        <li>Engineering order customization</li>
+                        <li>Phased implementation planning</li>
+                        <li>Modification kit development</li>
+                        <li>Cost-benefit analysis</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Maintenance Program Optimization</h3>
+                    <p>Data-driven maintenance program development that balances safety, reliability, and cost.</p>
+                    <ul class="benefits-list">
+                        <li>MSG-3 analysis and program development</li>
+                        <li>Airline-specific customization</li>
+                        <li>Lifecycle cost optimization</li>
+                        <li>Reliability-centered maintenance principles</li>
+                        <li>Interval optimization analysis</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Reliability Program Management</h3>
+                    <p>Transform data into actionable insights with comprehensive reliability monitoring and analysis.</p>
+                    <ul class="benefits-list">
+                        <li>Reliability program establishment</li>
+                        <li>Performance monitoring and analysis</li>
+                        <li>Statistical trend analysis</li>
+                        <li>Corrective action development</li>
+                        <li>Predictive maintenance implementation</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Defect Management Systems</h3>
+                    <p>Streamline defect resolution with digital systems that enhance troubleshooting and prevent recurrence.</p>
+                    <ul class="benefits-list">
+                        <li>Digital defect reporting and tracking</li>
+                        <li>Advanced troubleshooting support</li>
+                        <li>Recurring defect analysis</li>
+                        <li>Maintenance error investigation</li>
+                        <li>Human factors analysis</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-grid" style="margin-top: 40px;">
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Aircraft Transition Management</h3>
+                    <p>Seamless aircraft induction and redelivery services that ensure operational readiness.</p>
+                    <ul class="benefits-list">
+                        <li>Pre-delivery technical assessment</li>
+                        <li>Delivery and acceptance support</li>
+                        <li>Redelivery preparation and management</li>
+                        <li>Entry-into-service requirement coordination</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⛽</div>
+                    <h3>Fuel Efficiency Programs</h3>
+                    <p>Reduce operating costs through comprehensive fuel efficiency optimization strategies.</p>
+                    <ul class="benefits-list">
+                        <li>Aircraft performance monitoring</li>
+                        <li>Weight reduction initiatives</li>
+                        <li>Aerodynamic improvement analysis</li>
+                        <li>Engine performance optimization</li>
+                        <li>Operational efficiency analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="case-study">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 30px;">Engineering Success Story</h2>
+                <h3>Maintenance Program Optimization for Regional Carrier</h3>
+                <p><strong>Challenge:</strong> A regional airline was experiencing excessive maintenance costs and aircraft downtime due to an outdated maintenance program.</p>
+                <p><strong>Solution:</strong> We conducted a comprehensive MSG-3 analysis and implemented a reliability-centered maintenance program.</p>
+                <p><strong>Results:</strong> 18% reduction in maintenance costs, 22% decrease in unscheduled maintenance events, and improved aircraft utilization.</p>
+            </div>
+        </div>
+    </div>
+
+    <section style="background: var(--light-grey); padding: 80px 0;">
+        <div class="container">
+            <h2 class="text-center">Engineering Excellence Delivers Results</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>Our engineering approach combines technical depth with operational practicality:</p>
+                <ul class="benefits-list" style="display: inline-block; text-align: left;">
+                    <li><strong>25+ years</strong> of aviation engineering experience</li>
+                    <li><strong>15-30% cost reduction</strong> in maintenance programs</li>
+                    <li><strong>99.5% reliability rates</strong> achieved for clients</li>
+                    <li><strong>Full regulatory compliance</strong> in all engineering solutions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Apex Aerospace Compliance Group. All rights reserved.</p>
+            <p><a href="index.html" style="color: var(--light-grey);">Back to Home</a></p>
+        </div>
+    </footer>
+</body>
+</html>

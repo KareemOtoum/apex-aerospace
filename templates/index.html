@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Aerospace Compliance Group | Aviation Compliance & Operational Excellence</title>
+    <style>
+        /* === ROOT VARIABLES & GLOBAL STYLES === */
+        :root {
+            --navy: #1e2b3c;
+            --light-navy: #2c3e50;
+            --grey: #7f8c8d;
+            --light-grey: #ecf0f1;
+            --accent: #e74c3c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--navy);
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--navy);
+            color: var(--navy);
+        }
+
+        .btn-secondary:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* === HEADER & NAVIGATION === */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            color: var(--navy);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--accent);
+        }
+
+        /* === HERO SECTION === */
+        #hero {
+            background: linear-gradient(rgba(30, 43, 60, 0.8), rgba(30, 43, 60, 0.8)), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3') no-repeat center center/cover;
+            color: var(--white);
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* === CLIENTS SECTION === */
+        #clients {
+            background: var(--light-grey);
+            padding: 50px 0;
+        }
+
+        .client-logos {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            opacity: 0.6;
+        }
+
+        .client-logo {
+            font-weight: bold;
+            color: var(--grey);
+            font-style: italic;
+        }
+
+        /* === SERVICES SECTION === */
+        #services {
+            background: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .service-category {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-header {
+            padding: 30px;
+            background: var(--light-navy);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .service-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .service-content {
+            padding: 30px;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .service-list li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .service-list li:before {
+            content: "✓";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .service-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .service-link {
+            display: inline-block;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .service-link:hover {
+            color: #c0392b;
+        }
+
+        /* === RESULTS SECTION === */
+        #results {
+            background: var(--light-navy);
+            color: var(--white);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .result-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .result-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* === ABOUT SECTION === */
+        .partner-profiles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .profile-card {
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 5px solid var(--light-grey);
+        }
+
+        .focus-list {
+            list-style: none;
+            text-align: left;
+            margin-top: 15px;
+        }
+
+        .focus-list li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .focus-list li:before {
+            content: "▸";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+        }
+
+        /* === CASE STUDIES SECTION === */
+        #case-studies {
+            background: var(--light-grey);
+        }
+
+        .case-studies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .case-study-card {
+            background: var(--white);
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .case-study-content {
+            padding: 30px;
+        }
+
+        .case-study-tag {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            margin-bottom: 15px;
+        }
+
+        /* === CTA SECTION === */
+        #cta {
+            background: linear-gradient(rgba(30, 43, 60, 0.9), rgba(30, 43, 60, 0.9)), url('https://images.unsplash.com/photo-1556388155-2b35dfd1def2?ixlib=rb-4.0.3') no-repeat center center/cover;
+            color: var(--white);
+            text-align: center;
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .footer-links h4 {
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: var(--light-grey);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--light-navy);
+            color: var(--grey);
+            font-size: 0.9rem;
+        }
+
+        /* === RESPONSIVE DESIGN === */
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                
+		<a href="#" class="logo">Apex Aerospace Compliance Group</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <!-- li><a href="#about">About</a></li> -->
+		    <li><a href="AboutUs.html">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#case-studies">Results</a></li>
+                    <li><a href="JoinUs.html">Careers</a></li>
+		    <li><a href="ContactUs.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h1>Aircraft Availability and Turn Around, Engineered by Compliance.</h1>
+            <p>We partner with airline and MRO leaders to transform regulatory frameworks—like Part CAMO and Part 145—into a strategic advantage, delivering measurable gains in operational reliability, maintenance turn over and fleet utilization.</p>
+            <div class="hero-buttons">
+                <a href="ContactUs.html" class="btn">Schedule a Free Operational Review</a>
+                <a href="#services" class="btn btn-secondary">View Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients">
+        <div class="container">
+            <h2 class="text-center">Trusted by Aviation Leaders</h2>
+            <div class="client-logos">
+                <div class="client-logo">Airline Partner 1</div>
+                <div class="client-logo">MRO Client 2</div>
+                <div class="client-logo">Aviation Group 3</div>
+                <div class="client-logo">Aero Solutions 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="text-center">Our Comprehensive Service Portfolio</h2>
+            <p class="text-center">Integrated solutions across compliance, engineering, planning, and technical records management</p>
+            
+            <div class="services-grid">
+                <!-- Quality Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>Quality Services</h3>
+                        <p>Building Robust Compliance Frameworks</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="E:\APEX Consulting\photo-1581094794329.jpg" alt="Quality Management" class="service-image">
+                        <ul class="service-list">
+                            <li>Lean Process Optimization & Gap Analysis</li>
+                            <li>MRO Software Customization & Integration</li>
+                            <li>Regulatory Manuals Development (MOE, CAME, SMS)</li>
+                            <li>Comprehensive Auditing Services</li>
+                            <li>Regulatory Licensing & Certification Support</li>
+                            <li>Capability Approvals Management</li>
+                            <li>Continuous Compliance Assurance</li>
+                        </ul>
+                        <a href="quality-services.html" class="service-link">View Detailed Quality Services →</a>
+                    </div>
+                </div>
+
+                <!-- Engineering Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>Engineering Services</h3>
+                        <p>Technical Excellence & Innovation</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="E:\APEX Consulting\photo-1468436139062.jpg" alt="Engineering Services" class="service-image">
+                        <ul class="service-list">
+                            <li>Technical Publications Management</li>
+                            <li>AD/SB Compliance & Engineering Order Customization</li>
+                            <li>Maintenance Program Development & Optimization</li>
+                            <li>Reliability Program Establishment & Management</li>
+                            <li>Defect Management Systems Implementation</li>
+                            <li>Aircraft Work Scope Development & Monitoring</li>
+                            <li>Aircraft Acquisition & Transition Management</li>
+                            <li>Fuel Efficiency & Performance Optimization</li>
+                        </ul>
+                        <a href="engineering-services.html" class="service-link">View Detailed Engineering Services →</a>
+                    </div>
+                </div>
+
+                <!-- Planning Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>Planning Services</h3>
+                        <p>Strategic Maintenance Optimization</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="E:\APEX Consulting\photo-1450101499163.jpg" alt="Maintenance Planning" class="service-image">
+                        <ul class="service-list">
+                            <li>Strategic Maintenance Planning (10-Year Horizon)</li>
+                            <li>Maintenance Program Implementation & Scheduling</li>
+                            <li>Materials & Supply Chain Management</li>
+                            <li>Engine/APU Management & Monitoring</li>
+                            <li>Modification & STC Project Coordination</li>
+                            <li>MRO Selection & Performance Oversight</li>
+                            <li>Contract Negotiation Support</li>
+                            <li>Regulatory Compliance Oversight & Reporting</li>
+                        </ul>
+                        <a href="planning-services.html" class="service-link">View Detailed Planning Services →</a>
+                    </div>
+                </div>
+
+                <!-- Technical Records Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>Technical Records</h3>
+                        <p>Digital Documentation & Compliance</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=600&h=400&fit=crop" alt="Technical Records" class="service-image">
+                        <ul class="service-list">
+                            <li>Technical Records Compliance Auditing</li>
+                            <li>Digital Documentation & Scanning Services</li>
+                            <li>Secure Archiving Solutions</li>
+                            <li>Storage Facility Design & Compliance</li>
+                            <li>Records Digitization & Management Systems</li>
+                            <li>Airworthiness Review Support</li>
+                        </ul>
+                        <a href="technical-records-services.html" class="service-link">View Detailed Records Services →</a>
+                    </div>
+                </div>
+
+                <!-- PART CAMO Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>PART CAMO Services</h3>
+                        <p>Continuing Airworthiness Management</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&w=600&h=400&fit=crop" alt="Part CAMO Services" class="service-image">
+                        <ul class="service-list">
+                            <li>CAME Development & Maintenance</li>
+                            <li>Airworthiness Review Management</li>
+                            <li>Maintenance Program Management</li>
+                            <li>Technical Records Oversight</li>
+                            <li>CAMO Interface Management</li>
+                            <li>Regulatory Authority Liaison</li>
+                        </ul>
+                        <a href="part-camo-services.html" class="service-link">View Detailed CAMO Services →</a>
+                    </div>
+                </div>
+
+                <!-- PART 145 Services -->
+                <div class="service-category">
+                    <div class="service-header">
+                        <h3>PART 145 Services</h3>
+                        <p>Maintenance Organization Excellence</p>
+                    </div>
+                    <div class="service-content">
+                        <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?ixlib=rb-4.0.3&w=600&h=400&fit=crop" alt="Part 145 Services" class="service-image">
+                        <ul class="service-list">
+                            <li>MOE Development & Maintenance</li>
+                            <li>Capability List Management</li>
+                            <li>Tool & Equipment Management</li>
+                            <li>Facility Compliance & Certification</li>
+                            <li>Production Planning & Control</li>
+                            <li>Quality Monitoring & Assurance</li>
+                        </ul>
+                        <a href="part-145-services.html" class="service-link">View Detailed 145 Services →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results">
+        <div class="container">
+            <h2 class="text-center">Delivering Measurable ROI</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <span class="result-number">15-25%</span>
+                    <h3>Reduction in Average Ground Time</h3>
+                </div>
+                <div class="result-card">
+                    <span class="result-number">99.9%</span>
+                    <h3>Regulatory Audit Success Rate</h3>
+                </div>
+                <div class="result-card">
+                    <span class="result-number">30%</span>
+                    <h3>Faster MRO Software Implementation ROI</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section 
+    <section id="about">
+        <div class="container">
+            <h2 class="text-center">Over 50 Years of Combined Frontline Experience</h2>
+            <p class="text-center">We founded Apex Aerospace after decades of seeing the same costly pattern: Airlines investing in new software or hiring more staff, but failing to connect their compliance strategy to their operational execution. We bridge that gap.</p>
+            
+            <div class="partner-profiles">
+                <div class="profile-card">
+                    <img src="E:\Apex Consulting\Fadi Photo1.jpg" alt="Fadi Otoum" class="profile-img">
+                    <h3>Fadi Otoum</h3>
+                    <p><strong>Co-Founder & Managing Partner – Maintenance & Systems</strong></p>
+                    <p>With 25 years dedicated to aircraft maintenance planning and MRO systems optimization, Fadi specializes in turning complex regulations into streamlined, efficient operations.</p>
+                    <ul class="focus-list">
+                        <li>Aircraft Maintenance Planning (Part CAMO/145)</li>
+                        <li>MRO Systems Implementation Leadership</li>
+                        <li>Ground Time Reduction</li>
+                        <li>Lean Process Implementation</li>
+                    </ul>
+                </div>
+                <div class="profile-card">
+                    <img src="E:\Apex Consulting\Raed Qutob.jpg" alt="Raed Qutob" class="profile-img">
+                    <h3>Raed Qutob</h3>
+                    <p><strong>Co-Founder & Managing Partner – Engineering & Quality</strong></p>
+                    <p>With over 30 years in aviation engineering and quality leadership, Raed has built and transformed Quality Management Systems for some of the industry's most respected organizations.</p>
+                    <ul class="focus-list">
+                        <li>Quality Management Systems (QMS)</li>
+                        <li>Regulatory Compliance & Auditing</li>
+                        <li>Engineering Leadership</li>
+                        <li>Safety Management Systems (SMS)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Case Studies Section -->
+    <section id="case-studies">
+        <div class="container">
+            <h2 class="text-center">Proven Results in Aviation</h2>
+            <p class="text-center">We don't just make promises; we deliver measurable outcomes.</p>
+            
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-content">
+                        <span class="case-study-tag">Ground Time Reduction</span>
+                        <h3>22% Reduction in AOG for Regional European Airline</h3>
+                        <p><strong>The Challenge:</strong> Chronic AOG and extended C-check turn times were crippling fleet availability.</p>
+                        <p><strong>Our Solution:</strong> We mapped their entire defect-to-closure process, implemented Lean 5S in the hangar, and re-configured their MRO Solution workflows.</p>
+                        <p><strong>The Result:</strong> <strong>22% reduction in average ground time</strong> and an additional 150 flight hours per aircraft per year.</p>
+                    </div>
+                </div>
+                
+                <div class="case-study-card">
+                    <div class="case-study-content">
+                        <span class="case-study-tag">Compliance & Certification</span>
+                        <h3>Successful EASA Part 145 Certification for Start-up MRO</h3>
+                        <p><strong>The Challenge:</strong> Facing EASA certification, they lacked the required Part 145 procedures and QMS.</p>
+                        <p><strong>Our Solution:</strong> We developed their entire Quality & Exposition manual suite and trained their staff, acting as their virtual Quality department.</p>
+                        <p><strong>The Result:</strong> <strong>Successful EASA Part 145 certification on first submission</strong>, with no findings.</p>
+                    </div>
+                </div>
+                
+                <div class="case-study-card">
+                    <div class="case-study-content">
+                        <span class="case-study-tag">Systems Implementation</span>
+                        <h3>Rescued MRO Systems Implementation</h3>
+                        <p><strong>The Challenge:</strong> A failing MRO system implementation was causing data errors and staff frustration.</p>
+                        <p><strong>Our Solution:</strong> We took over the project, re-aligned the configuration with their CAMO/Part 145 processes, and re-trained the team.</p>
+                        <p><strong>The Result:</strong> System went live within 4 months, with <strong>user adoption over 95%</strong> and a <strong>30% faster ROI</strong> than projected.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta">
+        <div class="container">
+            <h2>Ready to Unlock Your Fleet's Potential?</h2>
+            <p>Let's diagnose your biggest operational bottleneck in a free, no-obligation 60-minute session.</p>
+            <a href="ContactUs.html" class="btn">Claim Your Free Session</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="text-center">Contact Us</h2>
+            <p class="text-center">Reach out to start the conversation about your operational challenges.</p>
+            <div style="text-align: center; margin-top: 30px;">
+                <p><strong>Email:</strong> info@apexaerospace.com</p>
+                <p><strong>Phone:</strong> +962 799963803</p>
+                <p><strong>Office:</strong> 123 Aviation Way, Suite 500, Dallas, TX 75201</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="#" class="footer-logo">Apex Aerospace Compliance Group</a>
+                    <p>Translating regulatory compliance into operational advantage for the aviation industry.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="AboutUs.html">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#case-studies">Case Studies</a></li>
+			<li><a href="JoinUs.html">Careers</a></li>
+                        <li><a href="ContactUs.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="quality-services.html">Quality Services</a></li>
+                        <li><a href="engineering-services.html">Engineering Services</a></li>
+                        <li><a href="planning-services.html">Planning Services</a></li>
+                        <li><a href="technical-records-services.html">Technical Records</a></li>
+                        <li><a href="part-camo-services.html">PART CAMO</a></li>
+                        <li><a href="part-145-services.html">PART 145</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Apex Aerospace Compliance Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
